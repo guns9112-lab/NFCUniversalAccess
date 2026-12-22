@@ -1,0 +1,8 @@
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/hce_service_description"
+    android:requireDeviceUnlock="true">
+    <!-- Dedicated demonstration AID only. This is not a real building credential. -->
+    <aid-group android:category="other" android:description="Authorized test credential">
+        <aid-filter android:name="F0010203040506" />
+    </aid-group>
+</host-apdu-service>
